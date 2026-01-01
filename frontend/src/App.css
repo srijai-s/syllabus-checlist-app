@@ -1,0 +1,99 @@
+:root {
+  --primary-color: #646cff;
+  --bg-color: #f9f9f9;
+  --text-color: #213547;
+}
+
+body {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.App {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+  margin-bottom: 1rem;
+}
+
+button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.checklist-container {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.checklist-item {
+  padding: 0.5rem 0;
+}
+
+.type-unit .header-text {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  margin-top: 1rem;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 0.2rem;
+}
+
+.type-topic .header-text {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #555;
+  margin-top: 0.5rem;
+  margin-left: 0.5rem;
+}
+
+.type-task {
+  margin-left: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.badge {
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 8px;
+  color: white;
+}
+
+.badge.High { background-color: #e63946; }
+.badge.Medium { background-color: #fca311; color: black; }
+.badge.Low { background-color: #a8dadc; color: black; }
+
+.error {
+  color: red;
+  margin: 1rem 0;
+}
